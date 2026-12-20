@@ -1,3 +1,29 @@
+/*! @martlet/core v3.0.2
+ * SPDX-FileCopyrightText: 2026 James P. Howard, II
+ * SPDX-License-Identifier: MIT
+ *
+ * MIT License
+ *
+ * Copyright (c) 2026 James P. Howard, II
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
 .page-intro { background-color: var(--martlet-shell-bg); background-image: var(--hero-image); background-position: var(--hero-focal); background-size: cover; background-blend-mode: normal; }
   .page-intro__shade { display: grid; min-height: clamp(24rem, 38vw, 34rem); align-items: end; padding: clamp(8rem, 12vw, 11rem) 0 clamp(3rem, 6vw, 5rem); background: linear-gradient(103deg, rgb(31 20 11 / 94%), rgb(54 32 10 / 82%) 55%, rgb(37 26 17 / 34%)); }
   .page-intro--compact .page-intro__shade { min-height: clamp(20rem, 30vw, 27rem); }
@@ -8,3 +34,9 @@
   .page-intro p:not(.eyebrow) { max-width: 48rem; margin: 1.25rem 0 0; color: rgb(248 244 233 / 88%); font-size: clamp(1.08rem, 1.6vw, 1.3rem); line-height: 1.6; }
   .page-intro p a { color: inherit; text-decoration-color: var(--martlet-gold-bright); }
   @media (max-width: 48rem), (max-aspect-ratio: 4/5) { .page-intro__shade { min-height: 22rem; padding-block: 8rem 3rem; } .page-intro--compact .page-intro__shade { min-height: 20rem; } }
+
+:where(html) {
+  --martlet-design-system: "Martlet";
+  --martlet-version: "3.0.2";
+  --martlet-license: "MIT";
+}

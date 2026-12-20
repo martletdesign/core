@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.2
+
+- Retain the full MIT notice, SPDX attribution, package identity and release version in distributed CSS and JavaScript; expose non-rendering CSS provenance properties for public adoption discovery.
+
 ## 3.0.1
 
 - Restore bounded React control labels, wrapped actions and shrinkable form groups at narrow widths and enlarged text.
