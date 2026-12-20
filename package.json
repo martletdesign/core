@@ -1,11 +1,11 @@
 {
   "name": "@martlet/core",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "private": true,
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "build": "node scripts/build.mjs && node scripts/build-foundation.mjs && node scripts/export-reference.mjs",
+    "build": "node scripts/build.mjs && node scripts/build-foundation.mjs && node scripts/export-reference.mjs && node scripts/stamp-provenance.mjs",
     "test": "node --test scripts/*.test.mjs",
     "prepack": "npm run build && npm test"
   },
@@ -84,5 +84,6 @@
   },
   "devDependencies": {
     "typescript": "5.9.3"
-  }
+  },
+  "author": "James P. Howard, II"
 }
